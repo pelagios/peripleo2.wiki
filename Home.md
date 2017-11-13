@@ -4,7 +4,8 @@ Embed Example
 <!-- 
   *) allowfullscreen is needed for IIIF fullscreen support
   *) adjust width and height to your needs
-  *) src, in general, is http://peripleo.no5.at/embed/{url-encoded identifier of place of object}
+  *) src, in general, is 
+     http://peripleo.no5.at/embed/{url-encoded identifier of place of object}
  -->
 <iframe
   allowfullscreen="true"
