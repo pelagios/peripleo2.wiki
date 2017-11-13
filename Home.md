@@ -6,6 +6,9 @@ Embed Example
   *) adjust width and height to your needs
   *) src, in general, is 
      http://peripleo.no5.at/embed/{url-encoded identifier of place of object}
+  *) you'll probably need to take care of some minimal CSS styling of the iframe
+     yourself. I'd recommend a custom border (or border:none) since the iframe
+     will come with an ugly default border in most browsers
  -->
 <iframe
   allowfullscreen="true"
